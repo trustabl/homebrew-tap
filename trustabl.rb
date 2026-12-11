@@ -5,21 +5,21 @@
 class Trustabl < Formula
   desc "Find and fix agent reliability issues"
   homepage "https://github.com/trustabl/agent-reliability-analyzer"
-  version "0.1.18"
+  version "0.1.19"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.18/trustabl_0.1.18_darwin_amd64.tar.gz"
-      sha256 "27c1236365fed27cf05510bdeb576c77d1293a90fff3d1203b7f7b09cd1dd6c9"
+      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.19/trustabl_0.1.19_darwin_amd64.tar.gz"
+      sha256 "5e6ce5900bdcb899081a52a189448c11c9dcb02be8c1b0becad268acd2c7f59a"
 
       define_method(:install) do
         bin.install "trustabl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.18/trustabl_0.1.18_darwin_arm64.tar.gz"
-      sha256 "090a5c41d5f6186fd1731c10075d17a947964cf05c61410acc63f35e70e956ae"
+      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.19/trustabl_0.1.19_darwin_arm64.tar.gz"
+      sha256 "bb911edb9a26462fb8fb08d7f2fe6e285abeae8809c70d9b252bd1406e6dd03d"
 
       define_method(:install) do
         bin.install "trustabl"
@@ -29,15 +29,15 @@ class Trustabl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.18/trustabl_0.1.18_linux_amd64.tar.gz"
-      sha256 "15ea7ae09ade4d596af024d8ef8904af60dadfbd11f07c13e64ac00ee255441d"
+      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.19/trustabl_0.1.19_linux_amd64.tar.gz"
+      sha256 "88b7b6bf877e898dc3fd7ef9acb46a7706035c7ad16a83b251fff067b47240e5"
       define_method(:install) do
         bin.install "trustabl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.18/trustabl_0.1.18_linux_arm64.tar.gz"
-      sha256 "6e496e328eb9f3ba4dc43d74447c12e72c25d912616786789f2a250f52010ed3"
+      url "https://github.com/trustabl/agent-reliability-analyzer/releases/download/v0.1.19/trustabl_0.1.19_linux_arm64.tar.gz"
+      sha256 "cba151bf708f9a2f7b1cdd91a4690010cf8bef586befd0b4ad31d303c3f69ac6"
       define_method(:install) do
         bin.install "trustabl"
       end
